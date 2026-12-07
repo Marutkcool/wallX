@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Build outputs
+wallX
+wallX.app/
+*.dmg
+*.pkg
+build/
+DerivedData/
+.swiftpm/
+
+# App resources and personal media
+Resources/Wallpapers/
+
+# Icon generation files
+wallX.iconset/
+
+# Temporary files
+*.tmp
+*.log
+DMG/
